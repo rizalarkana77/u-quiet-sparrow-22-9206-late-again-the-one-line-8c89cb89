@@ -15,14 +15,14 @@ MAX_CHARS = 160
 
 APOLOGY = "Sorry I'm late"
 SETUP = (
-    "I actually arrived twenty minutes early, then sat in my car "
-    "rehearsing a casual entrance so nobody would know"
+    "I arrived 20 minutes early, then sat in my car rehearsing "
+    "how not to look early"
 )
-PUNCH = "and rehearsed myself late."
+PUNCH = "until I actually was."
 
 
 def compose() -> str:
-    return f"{APOLOGY} \u2014 {SETUP}, {PUNCH}"
+    return f"{APOLOGY} \u2014 {SETUP} {PUNCH}"
 
 
 def check(line: str) -> str:

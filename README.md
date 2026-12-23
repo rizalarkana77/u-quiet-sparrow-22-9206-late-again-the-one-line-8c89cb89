@@ -10,13 +10,12 @@ Entry for the make.fun competition
 One line, at most 160 characters -- the funniest excuse for being
 late, with a fresh twist and the punch at the very end:
 
-> Sorry I'm late — I actually arrived twenty minutes early, then
-> sat in my car rehearsing a casual entrance so nobody would know,
-> and rehearsed myself late.
+> Sorry I'm late — I arrived 20 minutes early, then sat in my car
+> rehearsing how not to look early until I actually was.
 
 No traffic, no alarm clock, no dog. The speaker arrived early and
-was undone by vanity: rehearsing how to look casual about it until
-the rehearsal itself caused the lateness.
+was undone by vanity: rehearsing how not to look early until the
+rehearsal itself made them late -- the last words flip the excuse.
 
 ## Run
 
